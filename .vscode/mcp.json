@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "claude-mem": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\mcp-server.cjs"
+      ]
+    }
+  }
+}

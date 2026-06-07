@@ -1,0 +1,43 @@
+{
+  "description": "Claude-mem memory system hooks for VS Code Copilot agents",
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node \"C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\bun-runner.js\" \"C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\worker-service.cjs\" start",
+        "windows": "powershell -Command \"& node 'C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\bun-runner.js' 'C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\worker-service.cjs' start\"",
+        "timeout": 60
+      },
+      {
+        "type": "command",
+        "command": "node \"C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\bun-runner.js\" \"C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\worker-service.cjs\" hook vscode context",
+        "windows": "powershell -Command \"& node 'C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\bun-runner.js' 'C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\worker-service.cjs' hook vscode context\"",
+        "timeout": 60
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "type": "command",
+        "command": "node \"C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\bun-runner.js\" \"C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\worker-service.cjs\" hook vscode session-init",
+        "windows": "powershell -Command \"& node 'C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\bun-runner.js' 'C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\worker-service.cjs' hook vscode session-init\"",
+        "timeout": 60
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "node \"C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\bun-runner.js\" \"C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\worker-service.cjs\" hook vscode observation",
+        "windows": "powershell -Command \"& node 'C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\bun-runner.js' 'C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\worker-service.cjs' hook vscode observation\"",
+        "timeout": 120
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node \"C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\bun-runner.js\" \"C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\worker-service.cjs\" hook vscode summarize",
+        "windows": "powershell -Command \"& node 'C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\bun-runner.js' 'C:\\Users\\admin\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\worker-service.cjs' hook vscode summarize\"",
+        "timeout": 120
+      }
+    ]
+  }
+}

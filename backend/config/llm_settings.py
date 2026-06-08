@@ -8,7 +8,7 @@ from functools import lru_cache
 from backend.config.settings import get_settings
 
 SUPPORTED_LLM_MODELS: tuple[str, ...] = (
-    "qwen3.6-plus-2026-04-02-plus",
+    "qwen3.6-plus-2026-04-02",
     "qwen3.7-plus",
     "qwen-plus-2025-07-28",
 )

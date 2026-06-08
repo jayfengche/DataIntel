@@ -28,7 +28,7 @@ if str(ROOT) not in sys.path:
 
 API_BASE = "http://127.0.0.1:8000"
 AVAILABLE_LLM_MODELS: tuple[str, ...] = (
-    "qwen3.6-plus-2026-04-02-plus",
+    "qwen3.6-plus-2026-04-02",
     "qwen3.7-plus",
     "qwen-plus-2025-07-28",
 )

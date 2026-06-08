@@ -147,7 +147,7 @@ def test_resume_after_clarification_rejects_removed_model(tmp_path: Path, monkey
         profile.dataset_id,
         run=False,
         follow_up=False,
-        llm_model="qwen3.6-plus-2026-04-02-plus",
+        llm_model="qwen3.6-plus-2026-04-02",
     )
     legacy_task.llm_model = "qwen-mt-flash"
     storage.save_task(legacy_task, profile.dataset_id)

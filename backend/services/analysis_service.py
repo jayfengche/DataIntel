@@ -12,7 +12,7 @@ from backend.storage.database import get_storage
 from backend.tools.registry import get_tool_registry
 
 SUPPORTED_ANALYSIS_MODELS: tuple[str, ...] = (
-    "qwen3.6-plus-2026-04-02-plus",
+    "qwen3.6-plus-2026-04-02",
     "qwen3.7-plus",
     "qwen-plus-2025-07-28",
 )

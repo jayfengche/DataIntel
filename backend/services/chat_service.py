@@ -8,13 +8,13 @@ from backend.models.schemas import ConversationTurn
 from backend.storage.database import get_storage
 
 SUPPORTED_CHAT_MODELS: tuple[str, ...] = (
-    "qwen3.6-plus",
+    "qwen3.6-plus-2026-04-02-plus",
     "qwen3.7-plus",
     "qwen-plus-2025-07-28",
 )
 
 GENERAL_CHAT_SYSTEM_PROMPT = (
-    "你是 DataIntel 的通用 AI 助手。"
+    "你是 智能数据分析 的通用 AI 助手。"
     "当用户未上传数据时，直接回答问题；"
     "当上下文里有历史问答时，结合上下文保持连续性。"
     "回答保持准确、简洁、中文优先，不虚构不存在的文件或数据。"
